@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f6f5c">
+<title>しゃべTOEIC</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="topbar">
+  <button id="backBtn" class="icon-btn" aria-label="戻る" hidden>‹</button>
+  <h1 id="pageTitle">しゃべTOEIC</h1>
+</header>
+<main id="view"></main>
+<nav id="tabbar">
+  <a href="#home" data-tab="home"><span>🏠</span>ホーム</a>
+  <a href="#units" data-tab="units"><span>📚</span>ユニット</a>
+  <a href="#review" data-tab="review"><span>🔁</span>復習</a>
+  <a href="#stats" data-tab="stats"><span>📈</span>記録</a>
+</nav>
+<script src="units.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
